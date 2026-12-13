@@ -5,7 +5,7 @@ Source for [itiexamprep.com](https://itiexamprep.com): free, bilingual (English 
 ## What is on the site
 
 - 15 trade hubs with topic outlines
-- 418 practice questions across 18 question banks, each with an explanation in both languages
+- 423 practice questions across 18 question banks, each with an explanation in both languages
 - Timed mock tests that follow the real paper's subject mix, with no negative marking
 - Short notes for Employability Skills, Workshop Calculation & Science, and Engineering Drawing
 - Guides (admission, admit card, results, apprenticeship, jobs after ITI) and trade-wise blog articles
